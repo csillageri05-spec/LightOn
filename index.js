@@ -1,0 +1,1 @@
+const LAMPAK = ["","sarga","sarga","sarga","","","sarga","sarga",""];
